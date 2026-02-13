@@ -154,8 +154,7 @@ The game will open after a 2-second pre-buffering period.
 Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
-
-Mo License: open source
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgments
 
